@@ -3,12 +3,12 @@
 Summary:	%{_pearname} - Fast and Safe little cache system
 Summary(pl.UTF-8):	%{_pearname} - Szybki i bezpieczny system buforujący
 Name:		php-pear-%{_pearname}
-Version:	1.8.2
-Release:	3
+Version:	1.8.3
+Release:	1
 License:	LGPL
 Group:		Development/Languages/PHP
 Source0:	http://pear.php.net/get/%{_pearname}-%{version}.tgz
-# Source0-md5:	5a3bb30b288ec396e26cf041b5389923
+# Source0-md5:	f67bd1d681075110250a54101bb8f223
 URL:		http://pear.php.net/package/Cache_Lite/
 BuildRequires:	php-pear-PEAR >= 1:1.5.4
 BuildRequires:	rpm-php-pearprov >= 4.4.2-11
